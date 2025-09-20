@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Teste de Escopo com var</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      text-align: center;
+      padding-top: 50px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin-top: 20px;
+    }
+    #resultado {
+      margin-top: 30px;
+      font-size: 20px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Teste de Escopo com <code>var</code></h1>
+  <button onclick="mostrarMensagem()">Executar</button>
+  <div id="resultado"></div>
+
+  <script>
+    function mostrarMensagem() {
+      if (true) {
+        var mensagem = "Olá! Esta mensagem foi criada dentro do bloco if.";
+      }
+
+      // Testando se 'mensagem' está acessível fora do bloco
+      document.getElementById('resultado').textContent = mensagem;
+    }
+  </script>
+
+</body>
+</html>
